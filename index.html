@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KODNEST TIMES</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:"Times New Roman",serif;
+background:#f4f0e6;
+padding:20px;
+color:#111;
+}
+
+.newspaper{
+max-width:1700px;
+margin:auto;
+background:#faf8f2;
+border:3px solid black;
+padding:20px;
+}
+
+.top-bar{
+display:flex;
+justify-content:space-between;
+font-weight:bold;
+border-bottom:2px solid black;
+padding-bottom:10px;
+font-size:15px;
+}
+
+header{
+text-align:center;
+border-bottom:5px double black;
+padding:20px;
+}
+
+header h1{
+font-size:90px;
+letter-spacing:5px;
+}
+
+.tagline{
+font-size:20px;
+letter-spacing:3px;
+margin-top:10px;
+}
+
+nav{
+border-bottom:2px solid black;
+padding:10px;
+}
+
+nav ul{
+display:flex;
+justify-content:space-around;
+list-style:none;
+font-weight:bold;
+}
+
+.headline{
+text-align:center;
+padding:25px;
+border-bottom:2px solid black;
+}
+
+.headline h2{
+font-size:55px;
+}
+
+.headline p{
+font-size:22px;
+font-style:italic;
+margin-top:10px;
+}
+
+.hero{
+width:100%;
+height:500px;
+object-fit:cover;
+margin-top:20px;
+border:2px solid black;
+}
+
+.news-grid{
+column-count:5;
+column-gap:25px;
+margin-top:25px;
+}
+
+article{
+break-inside:avoid;
+margin-bottom:25px;
+border-bottom:1px solid #999;
+padding-bottom:15px;
+}
+
+article h3{
+font-size:24px;
+margin-bottom:10px;
+text-transform:uppercase;
+}
+
+article p{
+text-align:justify;
+line-height:1.6;
+font-size:17px;
+}
+
+article p::first-letter{
+font-size:42px;
+font-weight:bold;
+float:left;
+padding-right:6px;
+line-height:35px;
+}
+
+figure{
+margin:10px 0;
+}
+
+figure img{
+width:100%;
+height:180px;
+object-fit:cover;
+border:1px solid black;
+}
+
+figcaption{
+font-size:13px;
+font-style:italic;
+text-align:center;
+margin-top:4px;
+}
+
+aside{
+border:2px solid black;
+padding:15px;
+margin-top:20px;
+background:#fff;
+}
+
+aside h3{
+text-align:center;
+border-bottom:1px solid black;
+padding-bottom:8px;
+margin-bottom:10px;
+}
+
+aside ul{
+padding-left:20px;
+line-height:1.8;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:15px;
+margin-top:30px;
+}
+
+.stat-box{
+border:2px solid black;
+padding:20px;
+text-align:center;
+background:white;
+}
+
+.stat-box h2{
+font-size:35px;
+}
+
+footer{
+margin-top:30px;
+border-top:3px solid black;
+padding-top:15px;
+font-weight:bold;
+overflow:hidden;
+white-space:nowrap;
+}
+
+.ticker{
+animation:scroll 20s linear infinite;
+}
+
+@keyframes scroll{
+from{transform:translateX(100%);}
+to{transform:translateX(-100%);}
+}
+
+@media(max-width:1200px){
+.news-grid{
+column-count:2;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="newspaper">
+
+<div class="top-bar">
+<span>VOL. 01 ISSUE. 06</span>
+<span>KODNEST TIMES</span>
+<span>JUNE 2026</span>
+</div>
+
+<header>
+<h1>KODNEST TIMES</h1>
+<p class="tagline">EDUCATE • EMPOWER • EXCEL</p>
+</header>
+
+<nav>
+<ul>
+<li>HOME</li>
+<li>PLACEMENTS</li>
+<li>TECHNOLOGY</li>
+<li>COURSES</li>
+<li>STUDENT STORIES</li>
+<li>BLOG</li>
+<li>CONTACT</li>
+</ul>
+</nav>
+
+<main>
+
+<section class="headline">
+<h2>KodNest Empowering Future Software Engineers Across India</h2>
+<p>Special Newspaper Edition 2026</p>
+</section>
+
+<figure>
+<img class="hero" src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+</figure>
+
+<section class="stats">
+
+<div class="stat-box">
+<h2>50K+</h2>
+<p>Learners</p>
+</div>
+
+<div class="stat-box">
+<h2>1000+</h2>
+<p>Placements</p>
+</div>
+
+<div class="stat-box">
+<h2>100+</h2>
+<p>Hiring Partners</p>
+</div>
+
+<div class="stat-box">
+<h2>90%</h2>
+<p>Success Rate</p>
+</div>
+
+</section>
+
+<section class="news-grid">
+
+<article>
+<h3>KodNest Empowers Future Software Engineers</h3>
+<figure>
+<img src="https://media.licdn.com/dms/image/v2/D5610AQGGpxE8EQjM-Q/image-shrink_800/image-shrink_800/0/1719926374825?e=2147483647&v=beta&t=E33W5ikO-d4X31uduLKYeO3EMc0gpejjoUHZ8CwUcm4">
+<figcaption>Students learning Full Stack Development</figcaption>
+</figure>
+<p>KodNest continues transforming graduates into industry-ready software engineers through practical learning and real-world projects.</p>
+</article>
+
+<article>
+<h3>50,000+ Students Trained Across India</h3>
+<figure>
+<img src="https://highereducationplus.com/wp-content/uploads/2021/12/jntu.jpg">
+</figure>
+<p>Thousands of learners have successfully completed programs in Java, SQL, DSA and Web Development.</p>
+</article>
+
+<article>
+<h3>Full Stack Development Program</h3>
+<figure>
+<img src="https://i.ytimg.com/vi/pa7_Xa1douA/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDGhk0zg3Kc4R-kOFzXBoMqVNFxpg">
+</figure>
+<p>Students gain experience with HTML, CSS, JavaScript, React and backend technologies.</p>
+</article>
+
+<article>
+<h3>Placement Bulletin 2026</h3>
+<figure>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlZ9XHMbY_gdwH_SvCdcrXnrADHlQDM_iJnKw7Mf9Fn6I7IQKu9J_XlON_&s=10">
+</figure>
+<p>Record hiring activity has been observed with leading companies recruiting trained graduates.</p>
+</article>
+
+<article>
+<h3>AI & Machine Learning Special</h3>
+<figure>
+<img src="https://www.simplilearn.com/ice9/free_resources_article_thumb/ai_developer_tools.jpg">
+</figure>
+<p>Artificial Intelligence remains one of the most popular learning tracks among students.</p>
+</article>
+
+<article>
+<h3>Coding Corner</h3>
+<figure>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfbLDjisWBZqTyPj3PdS-Fgg_k3W4opULlAchsuhIBlqjKyKZWGN8dFmY&s=10">
+</figure>
+<p>Daily coding practice and DSA challenges help learners improve problem-solving skills.</p>
+</article>
+
+<article>
+<h3>Hackathon Champions</h3>
+<figure>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTjrgcV-5Xa0DPSiBqgCv5zetTRtKTKw8PfzkJAcO9OSX5m8ulUMA_ZZk&s=10">
+</figure>
+<p>Students showcased innovative solutions during coding competitions and hackathons.</p>
+</article>
+
+<article>
+<h3>Student Success Story</h3>
+<figure>
+<img src="https://www.kodnest.com/wp-content/uploads/2024/08/From-Biology-to-Backend-How-Soumya-Landed-an-8-LPA-Job-at-Infosys-YouTube.png">
+</figure>
+<p>A graduate transitioned from a non-IT background to a software developer role after training.</p>
+</article>
+
+<article>
+<h3>Mock Interviews Boost Confidence</h3>
+<figure>
+<img src="https://framerusercontent.com/images/wHvLWTN6tDklE5HT6n3eMZFz4UM.png?width=1536&height=1024">
+</figure>
+<p>Regular interview practice helps students understand corporate hiring expectations.</p>
+</article>
+
+<article>
+<h3>Industry Expert Sessions</h3>
+<figure>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9WXIOYbUxFeJQWUzEdkk_CAFF2pWRjuqSRAQ6mEqpyA&s">
+</figure>
+<p>Technology professionals frequently conduct seminars and mentorship programs.</p>
+</article>
+
+<article>
+<h3>Faculty Spotlight</h3>
+<figure>
+<img src="https://static.businessworld.in/SST%20(1)_20250519140124_original_image_43.webp">
+</figure>
+<p>Experienced mentors guide students through every stage of their learning journey.</p>
+</article>
+
+<article>
+<h3>Upcoming Recruitment Drives</h3>
+<figure>
+<img src="https://media.licdn.com/dms/image/v2/D5622AQFnWa9IaneveA/feedshare-shrink_800/B56ZYoPO6PGcAg-/0/1744431806990?e=2147483647&v=beta&t=Xf0Y-9ggWolM30pTH2wzeqnM-Jo_ISFJC_bY34kQaf0">
+</figure>
+<p>Infosys, TCS, Accenture and several other companies are expected to conduct hiring drives.</p>
+</article>
+
+<article>
+<h3>Cloud Computing Special</h3>
+<figure>
+<img src="https://onlinecourse.essinstitute.in/wp-content/uploads/2024/05/cloud-computing-web-development-course.jpeg">
+</figure>
+<p>Cloud platforms continue creating opportunities for skilled technology professionals.</p>
+</article>
+
+<article>
+<h3>Women in Technology</h3>
+<figure>
+<img src="https://www.stemwomen.com/wp-content/uploads/2019/06/Webp.net-resizeimage-2019-07-11T135655.719-720x520.jpg">
+</figure>
+<p>Many successful female graduates are inspiring the next generation of learners.</p>
+</article>
+
+<article>
+<h3>Project Showcase</h3>
+<figure>
+<img src="https://media.licdn.com/dms/image/v2/C5612AQFQCdWF8QsyXQ/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1612352171724?e=2147483647&v=beta&t=LJd9yTJ6zTYGiIbCgrnWnQ9WjP9IZTyTA6MRtnqUjXs">
+</figure>
+<p>Students build real-world applications that strengthen portfolios and technical skills.</p>
+</article>
+
+<article>
+<h3>Career Guidance Program</h3>
+<figure>
+<img src="https://5.imimg.com/data5/SELLER/Default/2024/2/393413387/NC/AG/RC/138049338/career-guidance-services.jpg">
+</figure>
+<p>Career advisors help learners prepare resumes and plan professional growth.</p>
+</article>
+
+<article>
+<h3>Java Learning Track</h3>
+<figure>
+<img src="https://media.4dayweek.io/articles/1775973802105_b5f73d788c00b563.jpg">
+</figure>
+<p>Java remains one of the most demanded technologies in enterprise software development.</p>
+</article>
+
+<article>
+<h3>SQL Mastery Series</h3>
+<figure>
+<img src="https://i.ytimg.com/vi/vQox_ojuDnw/sddefault.jpg">
+</figure>
+<p>Database skills are developed through hands-on exercises and practical assignments.</p>
+</article>
+
+<article>
+<h3>Web Development Journey</h3>
+<figure>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6VCCO0DXDwZEYWESDfUJvpF9cyr5xS6FRcxLL_4deIJ5WXI3voaQ-z5-k&s=10">
+</figure>
+<p>Students create responsive and modern web applications using current technologies.</p>
+</article>
+
+<article>
+<h3>Future of Learning with KodNest</h3>
+<figure>
+<img src="https://media.licdn.com/dms/image/v2/D5622AQGdmp2Qc2G35A/feedshare-shrink_800/B56ZT9sDpvGoAg-/0/1739422974184?e=2147483647&v=beta&t=0mnarXkhBie9n1bDRM0st95pTOf44LItq5U7rZiVgus">
+</figure>
+<p>KodNest continues innovating education with industry-focused training and mentorship.</p>
+</article>
+
+</section>
+
+<aside>
+<h3>QUICK FACTS</h3>
+
+<ul>
+<li>50,000+ Learners Trained</li>
+<li>1000+ Successful Placements</li>
+<li>100+ Hiring Partners</li>
+<li>Live Industry Projects</li>
+<li>Mock Interviews</li>
+<li>Career Guidance</li>
+<li>Resume Workshops</li>
+<li>Hackathons & Coding Events</li>
+</ul>
+</aside>
+
+</main>
+
+<footer>
+<div class="ticker">
+BREAKING NEWS • AI SPECIAL EDITION • NEW FULL STACK BATCH STARTED • 1000+ PLACEMENTS ACHIEVED • HACKATHON WINNERS ANNOUNCED • INDUSTRY EXPERT VISITS • STUDENT SUCCESS STORIES • LEARN • CODE • SUCCEED • KODNEST TIMES
+</div>
+</footer>
+
+</div>
+
+</body>
+</html>
